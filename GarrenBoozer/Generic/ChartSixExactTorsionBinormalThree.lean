@@ -1,0 +1,136 @@
+import GarrenBoozer.Generic.ChartSixExactTorsionNormalThree
+
+namespace GarrenBoozer.Generic.ChartSixExactTorsion
+
+open DiskCoefficientEvaluation NearAxis Matrix FrequencyQuotientCoordinates SixWitness ChartSixExactInput
+
+noncomputable section
+
+theorem x₃_off (i j : ℕ) (h : i+j ≠ 3) : x₃.coeff i j = 0 := by
+  simp [x₃, coeff_mul_scalar, homogeneous, h]
+
+noncomputable def y₃ : Coefficients A :=
+  let qX := q₂Plus+shapeTerm D 2 z₃+shapeTerm D 0 x₃
+  cache 3 (DiskCoefficientEvaluation.primitiveV invSucc
+    (-homogeneous 2 (qX.rawJacobian 1 κ τ P.jacobian)*DiskCoefficientEvaluation.scalar c))
+
+private noncomputable def toroidalX₁₀ : A := D a-τ*b
+private noncomputable def toroidalX₀₁ : A := -(τ*c)
+private noncomputable def toroidalY₁₀ : A := D b+τ*a
+private noncomputable def toroidalY₀₁ : A := D c
+private noncomputable def crossX₁₀ : A := b*z₂.coeff 1 1-2*c*z₂.coeff 2 0
+private noncomputable def crossX₀₁ : A := 2*b*z₂.coeff 0 2-c*z₂.coeff 1 1
+private noncomputable def crossY₁₀ : A := -(a*z₂.coeff 1 1)
+private noncomputable def crossY₀₁ : A := -(2*a*z₂.coeff 0 2)
+private noncomputable def crossZ₁₀ : A := a*y₂.coeff 1 1+2*c*x₂.coeff 2 0-b*x₂.coeff 1 1
+private noncomputable def crossZ₀₁ : A := 2*a*y₂.coeff 0 2+c*x₂.coeff 1 1-2*b*x₂.coeff 0 2
+
+private noncomputable def J₂₀ : A :=
+  3*c*x₃.coeff 3 0-b*x₃.coeff 2 1+2*x₂.coeff 2 0*y₂.coeff 1 1-2*h₂*x₂.coeff 1 1+
+    crossX₁₀*toroidalX₁₀+crossY₁₀*toroidalY₁₀+crossZ₁₀*δ₁₀+
+    a*c*(D (z₂.coeff 2 0)-κ*x₂.coeff 2 0)-P.jacobian.coeff 2 0
+private noncomputable def J₁₁ : A :=
+  2*c*x₃.coeff 2 1-2*b*x₃.coeff 1 2+4*x₂.coeff 2 0*y₂.coeff 0 2-4*h₂*x₂.coeff 0 2+
+    crossX₁₀*toroidalX₀₁+crossX₀₁*toroidalX₁₀+crossY₁₀*toroidalY₀₁+crossY₀₁*toroidalY₁₀+
+    crossZ₀₁*δ₁₀+a*c*(D (z₂.coeff 1 1)-κ*x₂.coeff 1 1)-P.jacobian.coeff 1 1
+private noncomputable def J₀₂ : A :=
+  c*x₃.coeff 1 2-3*b*x₃.coeff 0 3+2*x₂.coeff 1 1*y₂.coeff 0 2-2*y₂.coeff 1 1*x₂.coeff 0 2+
+    crossX₀₁*toroidalX₀₁+crossY₀₁*toroidalY₀₁+
+    a*c*(D (z₂.coeff 0 2)-κ*x₂.coeff 0 2)-P.jacobian.coeff 0 2
+
+theorem y₃30_zero : y₃.coeff 3 0 = 0 := by simp [y₃, DiskCoefficientEvaluation.primitiveV]
+
+
+
+private theorem y₃_formulas :
+    y₃.coeff 2 1 = -J₂₀*c ∧
+    y₃.coeff 1 2 = -J₁₁*c*E (qScalar (1/2)) ∧
+    y₃.coeff 0 3 = -J₀₂*c*E (qScalar (1/3)) := by
+  refine ⟨?_, ?_, ?_⟩ <;>
+    simp [y₃, DiskCoefficientEvaluation.primitiveV, invSucc, map_one, q₂Plus, q₂, leading_term_shape, Shape.rawJacobian,
+      vectorDot, vectorCross, Shape.toroidalTangent, Shape.toroidalChange, Shape.partial, shapeTerm, add_shape_apply,
+      add_toroidal_apply, mapCoefficients, cadd, csub, cneg, czero, coeff_mul30, coeff_mul21, coeff_mul12,
+      coeff_mul03, cmul20, cmul11, cmul02, cmul10, cmul01,
+      cmul00, homogeneous, derivative, u, v, DiskCoefficientEvaluation.scalar, coeff_mul_scalar, term,
+      Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two, z₂_off, x₂_off, y₂_off, z₃_off, x₃_off,
+      y₂20_checked, invSucc, J₂₀, J₁₁, J₀₂, toroidalX₁₀, toroidalX₀₁, toroidalY₁₀, toroidalY₀₁,
+      crossX₁₀, crossX₀₁, crossY₁₀, crossY₀₁, crossZ₁₀, crossZ₀₁, δ₁₀] <;> ring
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 1000000 in
+theorem y₃21_checked : y₃.coeff 2 1 = ⟨S ⟨![68639085798426647183759036280013/149035748081191300358484295680000, -2102691776457369637693059029/1689747710671103178667622400, 1142571023220672882887875/306530196947138898624512, -5049646490478515625/37418236932023791336]⟩, ⟨![⟨![-598702999/2498926500, 16000/11333, 0, 0]⟩, ⟨![0, 0, 0, 0]⟩]⟩⟩ := by
+  have hTarget := target_jacobian_20
+  rw [y₃_formulas.1]
+  simp only [J₂₀, J₁₁, J₀₂, hTarget, toroidalX₁₀, toroidalX₀₁, toroidalY₁₀, toroidalY₀₁,
+    crossX₁₀, crossX₀₁, crossY₁₀, crossY₀₁, crossZ₁₀, crossZ₀₁, δ₁₀, z₂20_checked, z₂11_checked,
+    z₂02_checked, x₂20_checked, x₂11_checked, x₂02_checked, y₂11_checked, y₂02_checked, h₂_checked,
+    x₃30_checked, x₃21_checked, x₃12_checked, x₃03_checked]
+  try simp only [leading_a_checked, leading_b_checked, leading_c_checked, leading_nu_checked]
+  apply TrivSqZeroExt.ext <;>
+    simp (config := {failIfUnchanged := false}) only [κ, τ, k, t, map_zero, map_one, exactFstE, exactSndE, exactFstD, exactSndD,
+      TrivSqZeroExt.fst_mk, TrivSqZeroExt.snd_mk, TrivSqZeroExt.fst_zero, TrivSqZeroExt.snd_zero,
+      TrivSqZeroExt.fst_one, TrivSqZeroExt.snd_one, TrivSqZeroExt.fst_natCast, TrivSqZeroExt.snd_natCast,
+      TrivSqZeroExt.fst_add, TrivSqZeroExt.snd_add, TrivSqZeroExt.fst_neg, TrivSqZeroExt.snd_neg,
+      TrivSqZeroExt.fst_sub, TrivSqZeroExt.snd_sub, TrivSqZeroExt.fst_mul, TrivSqZeroExt.snd_mul,
+      op_smul_eq_smul, smul_eq_mul, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero,
+      sub_self, sub_zero, exactScalars_mul] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext i <;> fin_cases i <;>
+    simp (config := {failIfUnchanged := false}) only [exactMode_mul_zero, exactMode_mul_one, exactMode_add, exactMode_sub, exactMode_neg,
+      exactMode_scalar_zero, exactMode_scalar_one, exactMode_root_zero, exactMode_root_one,
+      FrequencyQuotientCoordinates.coeff, Matrix.cons_val_zero, Matrix.cons_val_one, exactBaseScalar_mul,
+      exactBaseMul_scalar, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero, sub_self, sub_zero] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext l <;> fin_cases l <;> decide +kernel
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 1000000 in
+theorem y₃12_checked : y₃.coeff 1 2 = ⟨S ⟨![0, 0, 0, 0]⟩, ⟨![⟨![0, 0, 0, 0]⟩, ⟨![-9533068850555737358613024368590039/2328683563768614068101317120000000, 128986210757739978044617903087/26402307979235987166681600000, 183868680593755241888755/38316274618392362328064, -4738120300634765625/4677279616502973917]⟩]⟩⟩ := by
+  have hTarget := target_jacobian_11
+  rw [y₃_formulas.2.1]
+  simp only [J₂₀, J₁₁, J₀₂, hTarget, toroidalX₁₀, toroidalX₀₁, toroidalY₁₀, toroidalY₀₁,
+    crossX₁₀, crossX₀₁, crossY₁₀, crossY₀₁, crossZ₁₀, crossZ₀₁, δ₁₀, z₂20_checked, z₂11_checked,
+    z₂02_checked, x₂20_checked, x₂11_checked, x₂02_checked, y₂11_checked, y₂02_checked, h₂_checked,
+    x₃30_checked, x₃21_checked, x₃12_checked, x₃03_checked]
+  try simp only [leading_a_checked, leading_b_checked, leading_c_checked, leading_nu_checked]
+  apply TrivSqZeroExt.ext <;>
+    simp (config := {failIfUnchanged := false}) only [κ, τ, k, t, map_zero, map_one, exactFstE, exactSndE, exactFstD, exactSndD,
+      TrivSqZeroExt.fst_mk, TrivSqZeroExt.snd_mk, TrivSqZeroExt.fst_zero, TrivSqZeroExt.snd_zero,
+      TrivSqZeroExt.fst_one, TrivSqZeroExt.snd_one, TrivSqZeroExt.fst_natCast, TrivSqZeroExt.snd_natCast,
+      TrivSqZeroExt.fst_add, TrivSqZeroExt.snd_add, TrivSqZeroExt.fst_neg, TrivSqZeroExt.snd_neg,
+      TrivSqZeroExt.fst_sub, TrivSqZeroExt.snd_sub, TrivSqZeroExt.fst_mul, TrivSqZeroExt.snd_mul,
+      op_smul_eq_smul, smul_eq_mul, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero,
+      sub_self, sub_zero, exactScalars_mul] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext i <;> fin_cases i <;>
+    simp (config := {failIfUnchanged := false}) only [exactMode_mul_zero, exactMode_mul_one, exactMode_add, exactMode_sub, exactMode_neg,
+      exactMode_scalar_zero, exactMode_scalar_one, exactMode_root_zero, exactMode_root_one,
+      FrequencyQuotientCoordinates.coeff, Matrix.cons_val_zero, Matrix.cons_val_one, exactBaseScalar_mul,
+      exactBaseMul_scalar, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero, sub_self, sub_zero] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext l <;> fin_cases l <;> decide +kernel
+
+set_option maxRecDepth 8192 in
+set_option maxHeartbeats 1000000 in
+theorem y₃03_checked : y₃.coeff 0 3 = ⟨S ⟨![277652585108374573724058399576671/248392913468652167264140492800000, 8294959195659738453630353219/938748728150612877037568000, 2006003857396734462916375/306530196947138898624512, 39484335838623046875/37418236932023791336]⟩, ⟨![⟨![-3690836185/2878763328, -17875/135996, 0, 0]⟩, ⟨![0, 0, 0, 0]⟩]⟩⟩ := by
+  have hTarget := target_jacobian_02
+  rw [y₃_formulas.2.2]
+  simp only [J₂₀, J₁₁, J₀₂, hTarget, toroidalX₁₀, toroidalX₀₁, toroidalY₁₀, toroidalY₀₁,
+    crossX₁₀, crossX₀₁, crossY₁₀, crossY₀₁, crossZ₁₀, crossZ₀₁, δ₁₀, z₂20_checked, z₂11_checked,
+    z₂02_checked, x₂20_checked, x₂11_checked, x₂02_checked, y₂11_checked, y₂02_checked, h₂_checked,
+    x₃30_checked, x₃21_checked, x₃12_checked, x₃03_checked]
+  try simp only [leading_a_checked, leading_b_checked, leading_c_checked, leading_nu_checked]
+  apply TrivSqZeroExt.ext <;>
+    simp (config := {failIfUnchanged := false}) only [κ, τ, k, t, map_zero, map_one, exactFstE, exactSndE, exactFstD, exactSndD,
+      TrivSqZeroExt.fst_mk, TrivSqZeroExt.snd_mk, TrivSqZeroExt.fst_zero, TrivSqZeroExt.snd_zero,
+      TrivSqZeroExt.fst_one, TrivSqZeroExt.snd_one, TrivSqZeroExt.fst_natCast, TrivSqZeroExt.snd_natCast,
+      TrivSqZeroExt.fst_add, TrivSqZeroExt.snd_add, TrivSqZeroExt.fst_neg, TrivSqZeroExt.snd_neg,
+      TrivSqZeroExt.fst_sub, TrivSqZeroExt.snd_sub, TrivSqZeroExt.fst_mul, TrivSqZeroExt.snd_mul,
+      op_smul_eq_smul, smul_eq_mul, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero,
+      sub_self, sub_zero, exactScalars_mul] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext i <;> fin_cases i <;>
+    simp (config := {failIfUnchanged := false}) only [exactMode_mul_zero, exactMode_mul_one, exactMode_add, exactMode_sub, exactMode_neg,
+      exactMode_scalar_zero, exactMode_scalar_one, exactMode_root_zero, exactMode_root_one,
+      FrequencyQuotientCoordinates.coeff, Matrix.cons_val_zero, Matrix.cons_val_one, exactBaseScalar_mul,
+      exactBaseMul_scalar, mul_zero, zero_mul, mul_one, one_mul, add_zero, zero_add, neg_zero, sub_self, sub_zero] <;>
+    apply FrequencyQuotientCoordinates.ext <;> funext l <;> fin_cases l <;> decide +kernel
+
+end
+
+end GarrenBoozer.Generic.ChartSixExactTorsion

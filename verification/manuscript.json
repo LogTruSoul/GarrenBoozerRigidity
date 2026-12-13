@@ -1,0 +1,16 @@
+{
+  "title": "Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis",
+  "article": "arXiv:2612.03976",
+  "revision": "Local replacement candidate, 2026-12-13",
+  "corresponding_authors": [
+    "Hanxiao Zhang",
+    "Tailin Wu"
+  ],
+  "main_tex_sha256": "292a5e954d622759d19a675e3974843ea10ac267904023169bef317bac7cdda8",
+  "submission_filename": "GarrenBoozer_arXiv_2612.03976_submission.tar.gz",
+  "submission_sha256": "4d8984f983b64b4a581cb1109c0e1e354699d0a677a6b0a6695fb90a833c6ee0",
+  "packages": {
+    "03_Lean_Infrastructure": "f917f752b5752e6b967fe3c13c41712288ee6f99fa2cc8e968df8d16ed8cdb33",
+    "04_Lean_Paper": "3f87590f844b2b3583bc5b9556fef59952a33fdfcd0b383712a6e43f9594fc85"
+  }
+}

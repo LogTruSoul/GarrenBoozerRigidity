@@ -1,0 +1,1811 @@
+'GarrenBoozer.hasFDerivAt_of_parameter_spatial_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.contDiffAt_succ_of_parameter_spatial_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.tendstoUniformlyOn_parameterSlopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.hasFDerivAt_parameterVariation_of_compactTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.contDiffAt_parameterVariation_of_compactSpatialDerivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.CompactSpatialC2On.contDiffAt_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.CompactSpatialDerivativeTracesAt.contDiffAt_joint_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.CompactSpatialDerivativeTracesAt.contDiffAt_parameterVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.periodicIntervalTrace_apply_of_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.BoozerEquilibriumAt.diskCovector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.axisCurrent_eq_zero_of_mhd_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerPitchTaylor_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerGeometricTargets_peano_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalFrameOffsets_transverse_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.physicalFrameOffsets_toroidal_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalFrameOffsets_toroidal_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.chartFrame_eq_physicalFrenet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalBoozer_geometricJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.frenetBasis_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_frenet_of_unitFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.curveAxisFrenet_of_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskAxisCurve_positiveSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskAxisJetData_vanishesBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalBoozer_geometricJets_of_axisChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.axisDerivativeTrace_of_compactSpatialFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.contDiffOn_compactTrace_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.exists_contDiffOn_compactTrace_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.ContDiffOn.compactTrace_prodMk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.iteratedFDeriv_comp_linear_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.iteratedFDeriv_directional_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.toroidalAxisDerivativeTrace_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.curveAxisCurvature_eq_of_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.curveAxisTorsion_eq_of_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.axisInvariantTrace_of_compactFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.axisFrameTrace_of_compactFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalFrameOffsets_iteratedFDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalFrameOffsets_toroidal_iteratedFDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.offsetDerivativeTrace_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.offsetToroidalDerivativeTrace_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualDiskCoefficientTraces_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.quadratic_inverse_square_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalGeometricAmplitude_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformBoozerTargets_of_actual_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualUniformDiskJet_of_compactFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.scalarDiskCoefficientTraces_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.normalizedPressureMean_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_toroidalMean_eq_of_constant_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_FrenetOffsetTaylor_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.retainedGeometricJet_of_raw_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.uniformAmplitude_diskJet_vanishesBelow_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.axisymmetricQABoozerReference_equivariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.referenceFrenetOffsetTaylor_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTraces_of_local_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTaylor_toroidally_constant_of_mhd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.boozerPressureMeanJet_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerGeometricTargetsTaylor_toroidally_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.diskAxisSpeed_of_metricTargetJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.pressureBetaParticular_unique_of_normalizedPressureResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.RetainedGeometricJet.Compatible.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.RetainedGeometricJet.Compatible.restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformDiskPolynomial_evaluation_of_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_first_of_angular_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_highest_of_angular_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.CircularPressureAngularJet.firstMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.CircularPressureAngularJet.mixed_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_currentFree_BoozerDisk_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuumChart_jetRegularity_of_compactTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuumField_contDiffAt_of_disk_compactTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_currentFree_BoozerDisk_compactTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.toroidalPeriod_eq_one_of_embedded_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.physicalVacuumScale_toroidalPeriod_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_original_currentFree_BoozerDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_modeWitness_of_original_currentFree_BoozerDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.VacuumBoozerModeWitness.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.VacuumBoozerModeWitness.bounds_of_finite_QA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.VacuumBoozerModeWitness.rigidity_of_finite_QA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.joint_actual_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.quadratic_actual_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cubic_actual_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.toroidalReferenceStrength_eventually_angularIndependent_of_firstOrderQA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_modeWitness_of_original_currentFree_BoozerDisk_of_firstOrderReferenceQA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_rigidity_of_original_currentFree_BoozerDisk_finite_QA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.VacuumBoozerModeWitness.unit_joint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vertical_mode_two_actual_harmonic_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.restoredVacuumPotential_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.fixedBoozerStrengthTaylor_zero_under_relabeling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularTargets_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularParticularStep_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCompatibilityRows_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularParticularStep_addFree_of_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularConstantRows_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.forcedCircularRows_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenParameters_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenParameters_good73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenParameters_good113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyRows_simplePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyRows_frequencyTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyRows_residue_rankOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_simplePole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyQuadraticTangent_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyQuadraticNormal_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyQuadraticBinormal_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyQuadraticRawCurl_trace_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularObstructionMatrix_clearPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskRayHom_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_fluxProfileDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerGeometricTargets_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualBoozer_geometricJets_from_finiteProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualBoozer_geometricJets_from_transverseProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.radial_pitch_times_angular_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.pitchPoloidal_radial_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.magneticPressureRow_split_of_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.weakPressureRay_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.weakPressureRay_nonzeroMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerPressureRay_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerPressureRay_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.magneticPressureSource_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerPressureRay_allModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.iteratedDeriv_diskRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.beta_rotation_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.betaTrace_nonresonant_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.boozerBeta_toroidally_constant_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.contDiffAt_diskTaylor_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_diskTaylor_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.secondDeriv_diskTaylor_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.triangularRecurrence_of_rawRows_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.homogeneous_kernel_pderivV_of_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.normalizedPressure_mean_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.homogeneousShapeStep_unique_mod_binormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.AmplitudeTwo.truncate_modeDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.parameterAmplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.parameterAmplitude_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.parameterAmplitude_geometricRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.contDiffAt_diskTaylor_of_uniformDerivativeTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_diskTaylor_of_uniformDerivativeTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.hasFDerivAt_joint_of_uniformParameterDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformParameterAmplitude_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.uniformParameterAmplitudeHom_of_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformParameterAmplitudeHom_angleIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformAmplitude_geometricRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.uniformAmplitude_weakAngularMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylorAngularTrace_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.contDiffAt_diskTaylorAngularTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.axisSpeed_of_poloidalMetricJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.beta_nonresonant_near_circular_pressure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.highestFourierAmplitudeHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.firstFourierAmplitudeHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.highestFourierAmplitude_angleIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.highestFourierAmplitude_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.triangularShapeCoefficients_of_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.map_triangularShapeCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.map_restrictScalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.completeCovariantRows_of_curl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.completeCubicGeometricRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.rawMetric_ignoreHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.rawJacobian_ignoreHigher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingRiccati_of_rawCovariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureFirstShape_triangularRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureCubicFirstShape_triangularRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedAlgebraicRow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedAlgebraicRow_eq_staged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedDifferentialRow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedDifferentialRow_eq_staged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedRows_eq_staged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedCubicRows_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_linearSymbol_of_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.stagedPressureLinearCompatible_of_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_resonance_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.normalizedInverseSquare_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.inverseSquare_perturbation_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.rawCovariant_cubicResponse_ignoreBaseExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.strengthResponseShape_linearJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.stagedCubicStrengthResponse_of_rawCovariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeShape_triangularRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeCubicShape_metricJacobian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeCubicShape_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondRiccati_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeRows_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureQuadraticForcing_eq_staged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_twoAmplitude_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeRow_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondAmplitudeCubicRows_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_rigidity_of_retained_modal_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondModalObstructions_of_actualRawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondModalSixRows_of_retainedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondLinearModalRows_eq_staged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_linearRows_of_actualFirstModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_firstModalCoefficients_zero_of_zeroAxis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.firstModalGeometricJets_of_angularRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.firstModalShapeAngle_of_weakDerivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_linear_of_one_raw_first_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_rigidity_of_one_raw_modal_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_rigidity_of_one_modal_curlJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_first_of_one_modal_curlJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularSecondAmplitudeShapeStep_unique_mod_binormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularModalLeadingShape_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularModalLeadingTruncate_of_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularModalTorsion_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalPolynomial_of_axisymmetricVariations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.modalShapeAngle_truncate_of_weakDerivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.modalRawJacobian_of_angularRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalRawMetric_of_angularRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalRawCovariant_of_angularRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalShapeAngle_of_weakDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.weak_axisDisplacement_of_tangency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_periodic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_periodic_tangent_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.strengthVariation_of_toroidal_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.angular_transport_and_strength_of_line_tangency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.modal_transport_and_strength_of_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.angularRelabeling_firstVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_fixedLabel_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.localAngleReparametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cylindricalLine_of_angleLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.geometricAngleLift_of_cartesian_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cylindricalLine_of_cartesian_tangency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cylindricalSection_of_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.boozerLineCoordinates_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.boozerLine_tangent_of_contravariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.boozerLine_rate_integer_of_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.meridionalPitchProjection_of_contravariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.referenceToroidal_angularScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.fourierCoeff_fixedCoordinate_pitch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.angular_strength_of_cylindrical_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modal_radialTransport_of_fixedCoordinate_pitch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_periodic_fixedCoordinate_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.periodicAngleReparametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.eventually_positive_angularDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.periodicCylindricalSection_of_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.periodicLabelTraces_of_toroidal_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.periodicCovectorTraces_of_eulerianFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuumBoozer_profiles_of_periodic_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.hasDerivAt_vacuumFluxGaugePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.angularDerivative_of_normalizedVacuumGauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.angularMode_regular_of_meridional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modalPotential_of_periodic_vacuum_of_meridional_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.radialPitchAt_of_geometricContravariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.traceMode_regular_of_ungaugedCovector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.UngaugedCovectorChartData.of_vacuumForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_exact_periodicBoozerChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuumRigidity_of_joint_zeroRms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.LaurentRange.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.LaurentRange.top_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.amplitudeInverse_correct' depends on axioms: [propext, Quot.sound]
+'GarrenBoozer.Generic.QuadraticPoleBound.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.QuadraticPoleBound.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.QuadraticPoleBound.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.riccati_variations_poleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.doubledDeterminant_clearPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.hasFDerivAt_compactTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.contDiffOn_compactTrace_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.contDiffOn_compactTrace_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.rawResiduals_of_mhd_offAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.axisCurrent_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.fderiv_localBoozerTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.hasDerivAt_frenetPosition_toroidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.TangentFrame.changeBasis_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.curvatureVariation_cylindrical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.torsionVariation_cylindrical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.circle_reparametrization_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.circle_normal_modes_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_littleO_of_contDiffAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskPeano.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_parameterVariation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_currentQuotient_times_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.longitudinalRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.normalRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.binormalRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.primitiveV_with_free_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.weakToroidal_derivative_radialTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.weakPressureRow_taylor_of_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.modeDerivative_first_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.inverseAmplitudeTwo_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fluxRatio_littleO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.JetEq.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.JetEq.pderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.transverseCurl_add_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.riccati_of_linearCovariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.transverseCurl_freeBinormalShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.reconstruct_of_polynomial_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_weakToroidalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_mul_of_finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_curvatureTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.fourierCoeff_torsionTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.convolution_doubledFrequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureH23_mod_17_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureH23_integer_no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_linear_resonance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cleared_staged_determinant_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_doubledMode_no_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.resonancePolynomial_integer_mode_root_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.resonance_mode_candidates_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.comparison_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureUnitSquaredCost_ne_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.smallScale_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.largeScale_limit_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.largeScale_nearby_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.negative_small_branch_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.positive_small_branch_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.negative_large_branch_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.positive_large_branch_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.highResonanceRoot_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureModeTwo_root_in_cost_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureModeTwo_left_squared_cost_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressureModeTwo_right_squared_cost_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressureUnitSquaredCost_at_anchors_gt_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_squared_cost_global_minima_at_opposite_mode_two_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressureUnitSquaredCost_integer_modes_gt_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_unit_squared_cost_from_staged_determinant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.staged_pressure_linear_resonance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_pressure_two_orders_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.small_polarization_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.large_polarization_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_order_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_order_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_doubled_mode_obstructed_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_doubled_mode_obstructed_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_rank_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_augmented_rank_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_second_rank_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_second_augmented_rank_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_rank_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_first_augmented_rank_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_second_rank_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.raw_second_augmented_rank_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.sharp_cubic_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.stagedCubicStrengthResponse_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_modeTwo_harmonicCubicCosineCross_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_modeTwo_harmonicCubicSineCrossIm_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.modeTwo_cosineIncrement_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modeTwo_sineIncrementIm_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.axis_compatible_after_forcing_adjustment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.modeTwo_cosineIncrement_allows_staged_cancellation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.harmonicCosineShape_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.harmonicCosineShape_linearJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.harmonicCrossCurl_cosine_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.harmonicCrossCurl_cosine_differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modeTwoCosineIncrement_from_covariant_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.fourthOrderPoloidalMode_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.covariantCrossAtCircle_eq_rawIncrement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPitch_cubicMode_noncharacteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.fourthOrderStrength_realizes_cubicCurl_at_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.firstVariation_angleConstant_of_doubled_and_single_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.firstVariation_angleConstant_of_prescribed_cubic_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.cubicTaylorTangentQA_of_prescribed_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_radial_coefficient_ne_zero_on_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_resonant_tangent_torsion_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.twice_sq_fourierCoeff_le_real_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.toroidalCubicGramEnergy_eq_half_strength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.cubicGram_mode_sq_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicGramModeSq_eq_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicGram_angleConstant_of_zero_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.totalCubicEnergy_eventually_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.totalCubicEnergy_eventually_lower_of_contDiffAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.centeredCubicEnergy_eq_half_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.centeredCubicEnergy_eventually_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.centeredCubicEnergy_of_diskFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polynomial.discr_of_natDegree_eq_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.resonancePolynomial_discr_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.resonancePolynomial_discr_unique_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.resonancePolynomial_discr_root_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.resonancePolynomial_discr_nonzero_at_natural_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.single_constraint_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.PotentialDerivatives.strength_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.PotentialJet.strength_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.quadratic_rms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cubic_rms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_jet_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_jet_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_jet_joint_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.all_modes_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vertical_mode_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.exists_modal_harmonicPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.eval_modalPde_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cylindricalPotential_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.strengthPolynomial_cubicJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.strengthPolynomial_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.joint_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.quadratic_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cubic_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_dual_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_weighted_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.closed_mode_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.strength_firstVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.toroidal_advection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.fixedLabel_mode_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotientMulMatrix_represents_multiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.quotientCoordinateProduct_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.FrequencyQuotientCoordinates.representHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.quotient_root_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotientLaurentEvaluation_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.coordinateLaurentEvaluation_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyFirstRow_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyCubicRawCurl_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyAlgebraicRow_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_good_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotientMulMatrix_no_common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_6_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_6_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_4_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_4_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_7_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_7_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.principalOpen_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartUnion_dense_on_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.realPoint_mem_principalOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.beta_homogeneous_fourier_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.riccatiMode_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.triangularRecurrence_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.retainedCurl_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.secondShapeClosure_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.thirdShapeClosure_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingLongitudinal_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingNormal_of_rawMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingBinormal_of_rawJacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.longitudinalTwo_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.updatedMetricTwo_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.binormalTwo_particular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.pressure_mde_particular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.circularFluxProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.polynomialJacobian_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.polynomialContraction_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.polynomialFrenetRows_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.PeanoJet.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.PeanoVector.fieldLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.peanoCovariantRhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_transversePartial_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.finiteDerivative_update_eq_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_transversePartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualDisk_tangentPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualDisk_toroidalTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.chartFrame_eq_actualFrenet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualBoozer_geometricJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualBoozer_geometricJets_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.BoozerEquilibriumAt.residuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.finiteDerivative_cons_eq_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_diskTaylor_transverseSlice_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.transverseInverse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_secondOrderFluxProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskPeano_ghProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.geometry_target_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.mixedAxisDerivative_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingBinormal_fieldLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.leadingMetricRhs_of_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.equivariant_quadratic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.riccatiMode_solves_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.riccatiMode_solves_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_pressure_frequency_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_pressure_fourier_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_exists_highest_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_retainedAngular_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_pressure_mixed_tangent_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.stagedCubicStrengthResponse_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureCubicResponseMatrix_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.small_branch_cost_natural_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.large_branch_cost_natural_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.resonance_parameters_natural_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_costs_integer_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_cost_global_minima_at_opposite_mode_two_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_cost_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_cost_ratio_natural_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.axis_compatible_iff_determinant_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_cubic_compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.staged_cubic_strength_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circleQuadratic_curl_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circular_pressure_mean_of_quadratic_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureMetric_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureMetric_cubicPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureT_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureBeta_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureCubicShape_triangularRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureCubicCurl_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureCubicBackground_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureDerivedFirstRow_of_riccati' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureFirstRow_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.realCylindricalPotential_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.boozerOneForm_closed_of_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.beta_angular_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.local_vacuum_boozer_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.harmonic_of_complexModalLaplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.complexModalStrength_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.complexPotentialJet_firstPartials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.lowerZero_of_complexModalStrength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_modalPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_allModes_bound_of_modalPotential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_rigidity_of_complexMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modalPotential_of_closed_divFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modalStrength_of_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.weakToroidalDerivative_of_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modal_closedness_of_physical_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.cylindricalCovector_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.mode_divergence_of_physical_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.modalPotential_of_periodic_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.hasDerivAt_spatialDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuumEulerianVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuumLineProjection_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuumLineDisplacements_of_tangency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.PeriodicBoozerGeometryAt.of_periodic_cartesian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_normalized_periodicCartesianBoozer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.referenceBoozerPitch_integer_of_toroidal_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.referenceBoozerPitch_eqOn_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.changeDiskHelicity_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.changeDiskHelicity_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.changeDiskHelicity_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.local_referenceCrossSection_relabeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.align_pureToroidalReferenceChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.field_contDiffAt_of_shifted_fluxVacuumForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.normalize_zeroPitch_periodicCartesianBoozer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.UngaugedVacuumFormData.of_reference_relabeling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.exact_contravariant_changeDiskHelicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_zeroPitch_periodicCartesianBoozer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.referencePitch_eq_zero_of_QA_Boozer_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_QAReference_periodicCartesianBoozer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_Boozer_profiles_of_exact_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_covariant_family_on_original_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.chartStrengthMode_eq_zero_of_exact_QA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuumRigidity_of_local_QA_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularParameters.gamma_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularParameters.regular_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCompatibilityRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.solveCircularCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularParameters_riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularConstantRow_quadratic_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularConstantRows_cubic_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularGamma_curl_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.solveCircularCompletion_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularConstantRows_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.forcedCircularRows_quadratic_simplePole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.forcedCircularInputs_poleBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.common_pole_minor_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.polynomial_even_part_of_simple_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.degree_four_after_leading_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.determinant_clear_three_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.quotient_norm_excludes_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.signed_minors_at_linear_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.twoOrder_obstruction_in_frequencyChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart6_witness_norm_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart4_witness_norm_nonzero_at_pressure_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chart7_witness_norm_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart6_witnesses_in_manuscript_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSixWitnessPolynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_quartic_two_isolated_simple_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularConstantRows_affine_of_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCompletion_of_zero_affine_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCompletion_of_lifted_zero_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.frequencyRows_constant_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSixQuadratic73.chartSix_staticRows73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion73_of_staticRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion113_of_staticRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSixQuadratic73.chartSix_actualObstructionQuadratic73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSixQuartic73.chartSix_actualObstructionQuartic73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualModulus73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualSecondMember73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualCoordinateDet73_atCandidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.valid_of_verified_obstruction73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion_actual73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chartSix_actualCoordinateDet73_atSolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualModulus113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualSecondMember113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_combinedQuadratic113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_combinedPlus113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_combinedMinus113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_completion_actual113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualCoordinateDet113_atSolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chartSix_real_valid_of_residue113' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartFour_actualLinearGcd73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actualLinearGcd113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualLinearGcd73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_actualLinearGcd113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_linearMinors_coprime113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chartSix_real_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart7_raw_pair_no_common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart6_m2_resonant_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart4_m2_resonant_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart6_Laurent_reduction_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart6_Laurent_reduction_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart4_Laurent_reduction_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart4_Laurent_reduction_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart7_Laurent_reduction_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chart7_Laurent_reduction_113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.raw_axisymmetricQABoozerReference_equivariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.circularAngularMode_iteratedDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.curveAxis_curvatureTorsion_mode_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.compactSpatialTraces_comp_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.diskAxisTrace_of_spatialTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.compactDiskAxisTraces_of_periodicFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.circularAxis_uniformAmplitude_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.diskAxis_uniformAmplitude_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.circularAxis_mode_vanishes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.circularDisplacement_rigid_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.curveAxis_displacement_rigid_decomposition_of_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformFrenetOffsets_fourierCoefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.normalizedPressure_mean_of_quadratic_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.pressureBetaParticular_of_zero_flux_mean_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.transverseCoefficient_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularRowsInQuotientCoordinates_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularTargets_match_normalized_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyRows_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureAngularJet_of_reference_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureTargets_match_modal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureModalTargets_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureReferenceTargets_of_radialCoefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureBeta_of_normalized_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.poloidalQuadratic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_quadratic_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.diskTaylor_quadratic_of_zero_poloidalMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTaylor_toroidally_constant_near_pressure_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularReferenceProfile_of_real_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.physicalAngularTargets_of_constant_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.staticCircularLeading_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.staticShapeLayers_of_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.StaticCircularFirstOrder.add_higher_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.staticCircularCurl_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularConstantRows_of_static_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCompletion_of_static_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.normalizedBoozerTargets_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureReferenceJet_static_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureReferenceJet_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureReferenceJet_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureCompletion_eq_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureCompletion_of_physical_static' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureBeta_of_reference_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.unitCircle_frenet_normalizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.staticCircularPhysicalJet_of_equivariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.uniformStaticCircularPhysicalJet_of_equivariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.retainedPhysicalJet_axisPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.retainedStaticCircularPhysicalJet_of_axisChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressure_reference_disk_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressureAuxiliaryTargets_of_actual_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureAngularJet_of_physicalTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.diskAxisFrenetFrame_differentiableAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalAngularAxisSpeed_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformPitch_evaluation_angleIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformGeometricTargets_evaluation_angleIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.cubic_perturbation_mul_of_axis_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.transverseInverseWith_cubic_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.normalized_inverseSquareWith_cubic_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.normalized_boozerTargets_cubic_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.circularFluxProfiles_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.periodicDiskGerm_of_periodicTube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.jacobian_planarUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.rawJacobian_planarUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.outwardPressure_axisDisplacement_of_exact_QA_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_tangent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_toroidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.modalStrengthCorrection_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicStrength_curlQuadratic_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicStrength_compensatedCurl_of_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.DiskJetData.completeQuadraticCovariantRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondModalStrengthRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_twoAmplitude_stagedRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_bound_of_modal_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_modal_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressureCubicResponse_dualNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureResponseCovector_dualNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureStagedDual_eq_covector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressureStagedResponseSquaredCost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_canonical_displacement_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondRawStrengthRows_of_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_one_rawModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_angular_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressureSecondCubicStrength_completeJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_cubicUnitCost_attained_compatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_cubicUnitCost_attained_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.physicalAngularTargets_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.physicalStrengthWeight_of_axis_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.physicalStrengthDifference_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.physicalDoubledCubicStrength_eq_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.physicalStrengthDifference_firstProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPressure_first_of_angular_retainedJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_shape_spectrum_of_axis_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.circularPhysicalShape_of_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_cubic_cost_of_circular_strength_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.frozenAngularProfile_of_referenceJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.physicalStrengthCoefficient_amplitudes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.physicalCubicMode_eq_geometricAngularMode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_cubicBounds_of_physicalStrengthTraces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressure_cubicBounds_of_normalized_Boozer_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.outwardPressure_totalCubicBounds_of_normalized_Boozer_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.geometricAngularMode_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.strengthSq_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.physicalCubicBounds_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.physicalCubicBounds_of_positiveModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicStrengthMode_identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.cubicStrengthMode_normalizedMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.circularModalShape_complete_of_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_one_retainedModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_angular_retainedJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_strengthSq_unitBound_of_angular_strengthProfile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.pressure_canonical_scaledCosts_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.pressure_resonant_displacement_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.boozerTargets_cubic_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTaylor_toroidally_constant_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTaylor_toroidally_constant_near_pressure_family_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.constant_beta_coefficient_trace_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_differentialCurvature73_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_differentialTorsion73_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_differentialMinor73_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualModulus73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualModulus73_monic_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualModulus73_normalizedCoefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_algebraicCurvature73_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_algebraicTorsion73_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_algebraicMinor73_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_algebraicMinor73_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_modulus73_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_modulus73_factors_isCoprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven73_coordinates_eq_of_factor_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_canonicalCurvature73_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_canonicalTorsion73_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_canonicalCurvature73_quartic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_canonicalTorsion73_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_doubledCurvature73_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_doubledTorsion73_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_doubledCurvature73_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_doubledTorsion73_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_obstruction73_cubic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_obstruction73_quartic_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_obstruction73_coordinates_of_factor_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualCoordinateDet73_of_factor_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.axisymmetricReference_betaTaylor_constant_of_punctured_boozer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.circularFluxProfiles_and_beta_of_mhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.circularFluxProfiles_and_beta_of_axisymmetric_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualLeadingRiccati_of_rawCovariantRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualLeadingRiccati_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.actualQuadraticClosure_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.transverseShapeRecurrence_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.quadraticParticular_binormal_of_rawRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_actualCubicBinormalCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualCubicClosure_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.cubicParticular_binormal_of_rawRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.hasDerivAt_actualDiskOffsetCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.physicalCompatibility_of_boozer_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.physicalCompatibility_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaTrace_selected_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.betaHomogeneousModesRemoved_of_nonresonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaTrace_toroidally_constant_of_selected_modes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaDiskTaylor_toroidally_constant_of_selected_modes_and_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.boozerLeadingTargets_of_actualStrength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.curveAxisCurvature_contDiffAt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.physicalLeadingRiccati_of_boozer_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.uniformParameterAmplitude_testedPressureCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.betaPressureRayCoefficients_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.magneticPressureSourceTargetJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.magneticPressureSource_peano_of_geometricTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.magneticPressureSourceRayCoefficients_of_uniformTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualWeakPressureRay_parameterVariations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.compactFamily_weakPressureRay_parameterVariations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.boozerPressureRay_allModes_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.actualWeakPressureRay_parameterVariations_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.compactFamily_weakPressureRay_parameterVariations_of_quadratic_qa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.CurrentFreeBoozerDiskAt.direction_of_punctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.currentFreeBoozerFamily_direction_of_punctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_actual_normalized_circle_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_actual_normalized_circle_family_of_oneSidedPitch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.joint_actual_signed_harmonic_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.restoredVacuumPotential_signed_Taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.DiskCoefficientEvaluation.ofPolynomial_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.DiskCoefficientEvaluation.ofPolynomial_primitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.DiskCoefficientEvaluation.cache_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.DiskCoefficientEvaluation.rows_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLinearFrequencyRows_eval₂_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCanonicalRowsRaw_eval₂_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCanonicalObstructionRaw_eval₂_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualFirstLinearRow_at_one73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualFirstLinearRow_at_one113' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_eq_of_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFirstLinearRow_eq_of_four_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.eval₂_eq_of_cleared_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_curvatureFirstRow73_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_torsionFirstRow73_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_curvatureFirstRow73_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_torsionFirstRow73_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_curvatureFirstRow113_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_torsionFirstRow113_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_curvatureFirstRow113_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_torsionFirstRow113_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualDifferentialCurvature_at_one73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.LaurentRange.eq_poleCleared_of_evaluations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.primitiveVWith_of_homogeneous_of_bounded_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.CurrentFreeBoozerDiskAt.toroidalCov_eq_one_of_unitCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.originalVacuum_referenceDerivatives_of_poloidalPhase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.VacuumBoozerModeWitness.bounds_on_original_axis_of_original_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_original_currentFree_BoozerDisk_modal_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Pressure.cubicStrength_compensatedCurl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.BoozerEquilibriumAt.toroidalCov_zeroHelicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.zeroHelicityBoozerRows_at_axis_of_punctured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.contDiffAt_fluxProfile_transverseSlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Geometry.axisymmetricBoozerReference_equivariance_of_puncturedTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_differential_top_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_algebraic_top_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSignedLinearMinor_algebraic_next_top_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyChartFour_natDegree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyChartSix_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFrequencyChartSeven_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.linear_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCanonicalTilt_riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.canonicalObstruction_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCanonicalObstructionRaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.canonicalCoordinateDetRaw_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.canonicalCoordinateDet_excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.primitiveVWith_coeff_add_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.transverseCoefficient_primitiveVWith_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.transverseCoefficient_homogeneousComponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.NearAxis.AmplitudeTwo.mul_insertQuadraticDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.AmplitudeTwo.insertQuadraticDisk_pderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.toroidalMode_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.realLaurent_toroidal_neg_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.toroidalMode_isRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.finite_toroidal_firstSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.mixedMode_rigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCompatibilityRows_firstCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFirstModeRows_of_projectedCompatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.modalShapeLayers_of_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularCompatibilityRows_of_modalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularShapeAndRows_of_modalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularLeading_of_modalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFirstModeRows_of_retainedModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFirstModeRows_of_normalizedModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularModalJet_of_angularProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFirstModeRows_of_angularProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRetainedReferenceProfile.firstProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRetainedReferenceProfile.highestProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFirstModeRows_of_angularReferenceProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularModalShape_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularFirstShape_zero_of_normalizedModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularFirstShape_zero_of_angularProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.exists_highestRetainedSpectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCompatibilityRows_quadratic_addition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularDoubledRows_of_projectedCompatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularDoubledRows_of_normalizedModalJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularDoubledRows_of_angularProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.physicalAngular_mixedRigidity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.physicalAxisDisplacement_of_compactFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.axisDisplacement_of_exact_QA_equilibria' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCompletion_of_actual_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.solveCircularCompletionWithPivots_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularRegularityOpen_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.regularCircularParameters_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.ofParameters_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.map_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.rows_congr_invSucc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.fromRing_specializes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.map_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.map_linearRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.linearRows_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.map_canonicalRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.canonicalRows_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.map_canonicalDet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.canonicalDet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.coordinateNorm_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.localized_coordinateNorm_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.GoodReductionRing.exactValue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.GoodReductionRing.exactValue_ne_zero_of_residue_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.GoodReductionRing.map_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.GoodReductionRing.residue_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.GoodReductionRing.exactValue_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenGoodPrime73' depends on axioms: [propext, Quot.sound]
+'GarrenBoozer.Generic.chartSevenGoodPrime113' depends on axioms: [propext, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalScalars_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalScalars_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalLinear_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalLinear_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalModulusTail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalModulusTail_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_coordinateNorm_lift73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_linearNorm_rat_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_linearMinors_no_common_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalObstruction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSevenLocalObstruction_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualModulusRat_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualCoordinateDetRat_of_residue73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularCompletion_of_physical_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_linearMinors_coprime73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.NearAxis.exists_highest_fourier_frequency_of_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicQuadraticRows73_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicQuadraticFirst73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.z₃30_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.z₃21_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.z₃12_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.z₃03_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.x₃30_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.x₃21_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.x₃12_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.x₃03_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.y₃30_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.y₃21_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.y₃12_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.y₃03_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.q₃_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.F₃20_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.F₃11_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.F₃02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicQuadraticSecond73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicQuadraticThird73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_obstruction73_cubic_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.chartSeven_quarticQuadraticRows73_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.chartSeven_quarticTangentDegreeTwo73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.z₂20_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.z₂11_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.z₂02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.x₂20_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.x₂11_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.x₂02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.y₂11_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.y₂02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.q₂_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.F₂01_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.F₂10_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.h₂_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.chartSeven_quarticQuadraticFirst73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_pitch_degreeTwo73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_metric_degreeThree73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_jacobian_degreeTwo73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_covU_degreeThree73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_covV_degreeThree73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.regularCircularCompletion_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.regularCircularRecurrence_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.regularCircularObstruction_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.localizedModulus_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.localizedSecondMember_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularFrequencyChart.openPolynomial_eval_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.toroidalMode_rigidity_on_circularRigidityOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_dense_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularSymmetricRigidityOpen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularSymmetricRigidityOpen_open_dense_of_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSix_normalizedWitnessQuartic_irreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartFour_normalizedWitnessQuartic_irreducible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.witnessExact_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.WitnessIntegers.residue_solvedParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.WitnessIntegers.exact_solvedParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_particularQuadraticStep_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_firstModeParticularQuadraticStep_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_quadraticClosureBase_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_auxiliaryQuadraticClosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_particularCubicStep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_compatibilityRows_linear_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_modeTwo_actualKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_coordinateDetRaw_eq_actualQuotient73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_valid_of_actualDet73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_dense_of_chartSeven73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.F₃20_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.F₃11_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.F₃02_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenQuartic73.chartSeven_obstruction73_quartic_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualCoordinateDet73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_rational_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualModulus113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_algebraicMinor113_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenModulus113.chartSeven_actualForcing113' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenModulus113.chartSeven_actualObstruction113' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSeven_actualCoordinateDet113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSeven_rational_valid_of_residue113' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.circularRigidityOpen_open_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Pressure.outwardPressure_referencePitch_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.CircularRecurrenceScalars.fromRing_map_chart_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.localized_polynomialCoordinateNorm_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.coordinateLaurentEvaluation_eq_of_split_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.coordinateLaurentEvaluation_eq_of_coprime_factors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.PressureWitness.chart_map_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.PressureWitness.chart_map_residue73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.PressureWitness.chart_map_residue113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion_residue73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.completion_residue113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chart_map_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chart_map_residue73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.chart_map_residue113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_norm73_of_scalar_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartFourD473.chartFour_actualObstruction73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartFourD1973.chartFour_actualObstruction73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartFourD5473.chartFour_actualObstruction73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartFourD6973.chartFour_actualObstruction73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_modeTwo_valid_of_split_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_modulus73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_secondMember73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_obstruction73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actualCoordinateDet73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_modulus113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_secondMember113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actual_obstruction113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartFour_actualCoordinateDet113_atSolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_modeTwo_valid_mod113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_modeTwo_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.outwardPressure_modeTwo_resonant_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.circularSymmetricRigidityOpen_open_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSixExactCurvature.exactColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSixExactTorsion.exactColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_candidateCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_kernel_of_checked_torsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_actualKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_actual_resonant_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_actual_symmetric_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.SixWitness.modeTwo_actual_resonant_members_in_manuscript_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartFour_norm113_of_scalar_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_norm73_of_factor_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.chartSix_norm113_of_factor_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_actual_normalized_circle_family_on_separate_tubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_actual_normalized_circle_family_of_oneSidedPitch_on_separate_tubes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_actual_normalized_circle_family_of_oneSidedPitch_on_common_tube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.CompactSpatialDerivativeTracesAt.congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Geometry.BoozerEquilibriumAt.congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.paired_extendPeriodicBoozerChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.toroidalVacuum_of_local_actual_normalized_circle_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.fixedBoozerObservations_congr_on_fluxTube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.axisBoozerVariations_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_rigidity_congr_on_fluxTube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicTangent20Quadratic_const73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicTangentDegreeTwo73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicNormalDegreeTwo73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.chartSeven_cubicBinormalDegreeTwo73' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.q₂_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.F₂01_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.F₂10_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Generic.ChartSevenCubic73.h₂_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GarrenBoozer.Vacuum.normalizedCircle_referenceStrengthTaylor_of_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Vacuum.vacuum_bounds_of_normalized_circle_currentFree_BoozerDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GarrenBoozer.Generic.chartSevenCompletionCandidate_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+axis_power,axis_lead,numerator_power,denominator_power,cost_power,unit_lead,radial_over_unit_lead
+1,-1/4,46,32,7,10*sqrt(10)/7,2
+1,1/4,46,32,7,10*sqrt(10)/7,2
+2,-sqrt(7)/12 - 1/12,56,40,8,3*sqrt(2)/4,1
+2,-1/12 + sqrt(7)/12,56,40,8,3*sqrt(2)/4,1

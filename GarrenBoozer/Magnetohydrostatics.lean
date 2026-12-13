@@ -1,0 +1,50 @@
+import GarrenBoozer.NearAxis.AxisChartJets
+import GarrenBoozer.NearAxis.AxisInvariantTraces
+import GarrenBoozer.NearAxis.FrenetOffsetDerivatives
+import GarrenBoozer.NearAxis.OffsetDerivativeTraces
+import GarrenBoozer.NearAxis.ActualDiskCoefficientTraces
+import GarrenBoozer.NearAxis.PhysicalGeometricAmplitude
+import GarrenBoozer.NearAxis.PhysicalWeakPressureVariation
+import GarrenBoozer.NearAxis.FiniteQAPressureRay
+import GarrenBoozer.NearAxis.FiniteQABetaSelection
+import GarrenBoozer.NearAxis.PhysicalCircularFluxBeta
+import GarrenBoozer.NearAxis.ActualLeadingRiccati
+import GarrenBoozer.NearAxis.PhysicalLeadingRiccati
+import GarrenBoozer.NearAxis.ActualQuadraticClosure
+import GarrenBoozer.NearAxis.PhysicalCompatibility
+import GarrenBoozer.NearAxis.PhysicalCompatibilityFamily
+import GarrenBoozer.NearAxis.PhysicalBetaFamily
+import GarrenBoozer.NearAxis.PoloidalMeanJet
+import GarrenBoozer.NearAxis.PeriodicDiskGerm
+import GarrenBoozer.NearAxis.CircularFluxProfiles
+import GarrenBoozer.NearAxis.CubicTargetPerturbation
+import GarrenBoozer.NearAxis.PlanarJacobianUpdate
+import GarrenBoozer.Geometry.PuncturedAxisymmetricReference
+import GarrenBoozer.NearAxis.FrenetOffsetTaylor
+import GarrenBoozer.NearAxis.FrenetFourierCoefficients
+import GarrenBoozer.NearAxis.RetainedAmplitudeGeometry
+import GarrenBoozer.Geometry.AxisymmetricBoozerReference
+import GarrenBoozer.Geometry.RawAxisymmetricBoozerReference
+import GarrenBoozer.Geometry.CircularAxisFourier
+import GarrenBoozer.Geometry.StaticCircularPhysicalJet
+import GarrenBoozer.Vacuum.ActualHarmonicAttainment
+import GarrenBoozer.Vacuum.ActualSignedHarmonicAttainment
+import GarrenBoozer.Vacuum.FiniteQAFamily
+import GarrenBoozer.Vacuum.OriginalVacuumRigidity
+import GarrenBoozer.Vacuum.OriginalVacuumModalBounds
+import GarrenBoozer.Vacuum.NormalizedCircleVacuumBounds
+import GarrenBoozer.Vacuum.AxisDirectionExtension
+import GarrenBoozer.Vacuum.ActualNormalizedVacuumFamily
+import GarrenBoozer.Vacuum.OneSidedActualVacuumFamily
+import GarrenBoozer.Vacuum.LocalChartFamily
+import GarrenBoozer.Vacuum.LocalObservationCongr
+import GarrenBoozer.Vacuum.RealHarmonicRestoration
+import GarrenBoozer.Vacuum.ReferencePitchFirstOrderQA
+
+/-!
+# Local magnetohydrostatics
+
+This entry point exposes Cartesian equilibrium, regular Boozer disks,
+physical Frenet geometry, finite derivatives, and local vacuum modes.
+It is intended for reusable near-axis arguments.
+-/
