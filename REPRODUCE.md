@@ -8,14 +8,14 @@ Use a fresh checkout or a source ZIP. Run commands at the repository root. Pytho
 python3 -B scripts/check_release.py
 ```
 
-This verifies both sets of Lean files and project configuration, all 233 library snapshot files, the program and data manifest, the theorem index, and recorded axiom sets. It does not require Lake. The two optional comparisons below need external material only if requested.
+This verifies both sets of Lean files and project configuration, all 234 library snapshot files, the program and data manifest, the theorem index, and recorded axiom sets. It does not require Lake. The two optional comparisons below need external material only if requested.
 
 ```sh
 python3 -B scripts/check_release.py --library ../LeanMagneticConfinement
 python3 -B scripts/check_release.py --arxiv ../Manuscript/GarrenBoozer_arXiv_2612.03976_submission.tar.gz
 ```
 
-The first comparison expects the separate Git checkout at the locked `v0.1.0` tag. A source ZIP has no Git history, so omit `--library` in that case. The second reads the manuscript tarball without extracting it. It verifies `main.tex`, both source manifests and all 688 original Lean files by digest. The only translated Lake setting is the library path. A repacked gzip may have a different whole-file digest.
+The first comparison expects the separate Git checkout at the locked `v0.1.0+apache.1` tag. A source ZIP has no Git history, so omit `--library` in that case. The second reads the manuscript tarball without extracting it. It verifies `main.tex`, both source manifests and all 688 original Lean files by digest. The only translated Lake setting is the library path. A repacked gzip may have a different whole-file digest.
 
 ## 2. Build and audit with Lean
 

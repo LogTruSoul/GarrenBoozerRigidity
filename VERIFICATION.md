@@ -8,7 +8,7 @@ The source set is the revised article identified by [its TeX and submission dige
 | --- | --- | --- |
 | Paper Lean files | 474, including 471 canonical modules | [Paper manifest](verification/source.sha256) |
 | Library Lean files | 214, including 204 canonical modules | [Library manifest](vendor/LeanMagneticConfinement/verification/source.sha256) |
-| Library dependency | `81235e4abfe319a60fa36c1aabb2231d3c365b45` | [Commit, tree and file lock](verification/infrastructure.json) |
+| Library dependency | `eef91415f7b9704416813d389c998c231096ebad` | [Commit, tree and file lock](verification/infrastructure.json) |
 | Paper audit | 1,027 commands, 1,026 distinct declarations | [Audit input](Audit.lean) and [recorded output](verification/axioms.txt) |
 | Library audit | 26 distinct declarations | [Audit input](vendor/LeanMagneticConfinement/Audit.lean) and [recorded output](vendor/LeanMagneticConfinement/verification/axioms.txt) |
 | Combined | 1,032 distinct declarations, 20 in common | [Release checks](scripts/check_release.py) |

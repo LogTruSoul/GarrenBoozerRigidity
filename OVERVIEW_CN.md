@@ -11,3 +11,5 @@
 - [复验指南](REPRODUCE.md)还列出了独立符号复算、核对基础库提交和核对 arXiv 归档的命令。
 
 论文作者依次为 Xinan Dai、Hanxiao Zhang、Tailin Wu。Hanxiao Zhang 与 Tailin Wu 为共同通讯作者。Hanxiao Zhang 完成了独立核验、论文修订和 Lean 4 形式化证明，明确了指定倍频下界所用的附加假设，并补充了总均方根估计。详见[贡献与授权说明](AUTHORS.md)。
+
+本仓库的原创 Lean 证明与软件采用 [Apache-2.0](LICENSE)。论文和第三方材料沿用各自的授权条款。

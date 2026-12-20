@@ -6,7 +6,7 @@ Lean 4 proofs accompanying *Local Nonlinear Rigidity of Quasi-Axisymmetric Magne
 
 ## Verify this checkout
 
-This repository contains the complete proof source, including the exact [LeanMagneticConfinement snapshot](vendor/LeanMagneticConfinement/README.md). No sibling checkout or Git submodule is needed. Install Git, Elan and Python 3.10 or later, then run from a fresh checkout of `v0.1.0`
+This repository contains the complete proof source, including the exact [LeanMagneticConfinement snapshot](vendor/LeanMagneticConfinement/README.md). No sibling checkout or Git submodule is needed. Install Git, Elan and Python 3.10 or later, then run from a fresh checkout of `v0.1.0+apache.1`
 
 ```sh
 python3 -B scripts/verify.py --fetch-cache
@@ -29,6 +29,10 @@ The selected `+2m` cost uses a first parameter variation preserving cubic quasi-
 
 ## Versions and credit
 
-[The paper record](https://arxiv.org/abs/2612.03976) identifies the article. [Manuscript metadata](verification/manuscript.json) identifies the exact revised source used here, without presuming a public revision number. [The dependency lock](verification/infrastructure.json) fixes LeanMagneticConfinement `v0.1.0` by commit and tree. The main package has 474 Lean files and the dependency has 214.
+[The paper record](https://arxiv.org/abs/2612.03976) identifies the article. [Manuscript metadata](verification/manuscript.json) identifies the exact revised source used here, without presuming a public revision number. [The dependency lock](verification/infrastructure.json) fixes LeanMagneticConfinement `v0.1.0+apache.1` by commit and tree. The main package has 474 Lean files and the dependency has 214.
 
 Hanxiao Zhang independently verified the results, prepared the revision and completed the Lean 4 formalization. Hanxiao Zhang and Tailin Wu are the corresponding authors. See [contributions and terms](AUTHORS.md), [citation metadata](CITATION.cff) and [maintenance guidance](CONTRIBUTING.md).
+
+## License
+
+The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material. The tag `v0.1.0+apache.1` records a licensing update to `v0.1.0`. Both tags use the same Lean proofs and Lake package versions.
