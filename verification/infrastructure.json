@@ -1,11 +1,11 @@
 {
   "repository": "LeanMagneticConfinement",
   "path": "vendor/LeanMagneticConfinement",
-  "tag": "v0.1.0+apache.1",
-  "commit": "eef91415f7b9704416813d389c998c231096ebad",
-  "git_tree": "71ffe272f122c4e39c85b7cb06f4ebdbcfa7bbec",
+  "tag": "v0.1.0+arxiv.2",
+  "commit": "028cd310dca72b853b32688344c1479521b197a1",
+  "git_tree": "f1c4fccdc1b25719dab2ae24437d64097959f655",
   "files": 234,
-  "manifest_sha256": "b3a32b53143c50343e838d0320eb49b995845e221edb5548b130a8e6fb2ab54c",
+  "manifest_sha256": "93764dc1679b6e9ede3ed571958dc0d992d829781aef3204d19d89895f3ccdc0",
   "toolchain": "leanprover/lean4:v4.36.0",
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 }

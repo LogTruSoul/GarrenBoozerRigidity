@@ -12,10 +12,10 @@ This verifies both sets of Lean files and project configuration, all 234 library
 
 ```sh
 python3 -B scripts/check_release.py --library ../LeanMagneticConfinement
-python3 -B scripts/check_release.py --arxiv ../Manuscript/GarrenBoozer_arXiv_2612.03976_submission.tar.gz
+python3 -B scripts/check_release.py --arxiv ../2612.03976-v2.tar.gz
 ```
 
-The first comparison expects the separate Git checkout at the locked `v0.1.0+apache.1` tag. A source ZIP has no Git history, so omit `--library` in that case. The second reads the manuscript tarball without extracting it. It verifies `main.tex`, both source manifests and all 688 original Lean files by digest. The only translated Lake setting is the library path. A repacked gzip may have a different whole-file digest.
+The first comparison expects the separate Git checkout at the locked `v0.1.0+arxiv.2` tag. A source ZIP has no Git history, so omit `--library` in that case. For the second, save the revised arXiv source archive as `../2612.03976-v2.tar.gz`. The command reads the manuscript tarball without extracting it. It verifies `main.tex`, both source manifests and all 688 original Lean files by digest. The only translated Lake setting is the library path. A repacked gzip may have a different whole-file digest.
 
 ## 2. Build and audit with Lean
 

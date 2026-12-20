@@ -1,14 +1,16 @@
 # GarrenBoozerRigidity
 
-Lean 4 proofs accompanying *Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis* by Xinan Dai, Hanxiao Zhang and Tailin Wu.
+Lean 4 proofs accompanying [*Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis*](https://arxiv.org/abs/2612.03976) by Xinan Dai, Hanxiao Zhang and Tailin Wu.
 
 [Main results](MainTheorems.lean) · [Theorem map](theorem_map.md) · [Proof overview](proof_overview.md) · [Reproduce](REPRODUCE.md) · [Verification](VERIFICATION.md) · [中文概览](OVERVIEW_CN.md)
 
 ## Verify this checkout
 
-This repository contains the complete proof source, including the exact [LeanMagneticConfinement snapshot](vendor/LeanMagneticConfinement/README.md). No sibling checkout or Git submodule is needed. Install Git, Elan and Python 3.10 or later, then run from a fresh checkout of `v0.1.0+apache.1`
+This repository contains the complete proof source, including the exact [LeanMagneticConfinement snapshot](vendor/LeanMagneticConfinement/README.md). No sibling checkout or Git submodule is needed. Install Git, Elan and Python 3.10 or later, then clone and verify the release.
 
 ```sh
+git clone --branch v0.1.0+arxiv.2 --single-branch https://github.com/LogTruSoul/GarrenBoozerRigidity.git
+cd GarrenBoozerRigidity
 python3 -B scripts/verify.py --fetch-cache
 ```
 
@@ -29,10 +31,16 @@ The selected `+2m` cost uses a first parameter variation preserving cubic quasi-
 
 ## Versions and credit
 
-[The paper record](https://arxiv.org/abs/2612.03976) identifies the article. [Manuscript metadata](verification/manuscript.json) identifies the exact revised source used here, without presuming a public revision number. [The dependency lock](verification/infrastructure.json) fixes LeanMagneticConfinement `v0.1.0+apache.1` by commit and tree. The main package has 474 Lean files and the dependency has 214.
+[Manuscript metadata](verification/manuscript.json) records the SHA-256 digests of the submitted TeX and archive. [The dependency lock](verification/infrastructure.json) fixes [LeanMagneticConfinement](https://github.com/LogTruSoul/LeanMagneticConfinement) `v0.1.0+arxiv.2` by commit and tree. The main package has 474 Lean files and the dependency has 214.
 
 Hanxiao Zhang independently verified the results, prepared the revision and completed the Lean 4 formalization. Hanxiao Zhang and Tailin Wu are the corresponding authors. See [contributions and terms](AUTHORS.md), [citation metadata](CITATION.cff) and [maintenance guidance](CONTRIBUTING.md).
 
+## Citation
+
+Xinan Dai, Hanxiao Zhang and Tailin Wu (2026). [*Local Nonlinear Rigidity of Quasi-Axisymmetric Magnetohydrostatic Equilibria Near a Circular Axis*](https://arxiv.org/abs/2612.03976), arXiv:2612.03976. The proofs correspond to the revision submitted as v2.
+
+For a reproduction, also cite Hanxiao Zhang, [*GarrenBoozerRigidity*](https://github.com/LogTruSoul/GarrenBoozerRigidity), `v0.1.0+arxiv.2`, and the Git commit used. The tag identifies this distribution. The Lake package version remains `0.1.0`.
+
 ## License
 
-The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material. The tag `v0.1.0+apache.1` records a licensing update to `v0.1.0`. Both tags use the same Lean proofs and Lake package versions.
+The original Lean sources and software are available under [Apache-2.0](LICENSE). See [attribution and scope](AUTHORS.md) for third-party material.
